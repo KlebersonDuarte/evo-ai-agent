@@ -19,7 +19,7 @@ A IA aprende a jogar um jogo simples de desvio de obstáculos usando:
 - Loops e lógica de programação
 - Salvamento/carregamento do melhor cérebro
 
-O único pacote externo usado para a parte visual é o `pygame`. A matemática da IA está toda neste projeto.
+O único pacote externo usado para a parte visual é o `pygame-ce` (fork mantido do pygame, com a mesma API: o código continua usando `import pygame`). A matemática da IA está toda neste projeto.
 
 ## Objetivo
 
